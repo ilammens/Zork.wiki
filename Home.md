@@ -3,7 +3,9 @@
 
 ##Original Zork
 ---
+
 Zork is a text-based game, which you can play on the cmd of your pc by downloading the (free!) source code, or by playing it in a website (play it [here](textadventures.co.uk/games/view/5zyoqrsugeopel3ffhz_vq/zork). It's an adventure game, and is still widely played (good games never die...!). You play by giving simple commands as "go north" or "take sword". You can encounter some nasty enemies along the way, and explore a wide range of rooms (or get lost in the forest... :evergreen_tree: :evergreen_tree: :evergreen_tree: :evergreen_tree: ). It takes place in a fantasy world named, as is to be expected, Zork (yay! everything makes sense!).
+
 ---
 
 ##Zork: Murder in the Catacombs
