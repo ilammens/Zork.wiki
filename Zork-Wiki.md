@@ -1,6 +1,3 @@
-#Zork Wiki
----
-
 ##Original Zork
 ---
 
